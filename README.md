@@ -1,5 +1,5 @@
-Make sure you are using node v12
+Use Node 20 or newer to build the site
 
 ```
-$ nvm use 12
+$ nvm use 20
 ```

@@ -1,6 +1,6 @@
 ROOT_DIR := $(shell pwd)
 BIN_DIR := $(ROOT_DIR)/node_modules/.bin
-NODE_SASS := $(BIN_DIR)/node-sass
+SASS := $(BIN_DIR)/sass
 BABEL := $(BIN_DIR)/babel
 BABEL_OPTIONS := src/js/ --out-file lib/script.js
 TMUX_SESSION := sdcpfundraiser
@@ -18,11 +18,11 @@ build-js-min: $(BABEL)
 watch-js: $(BABEL) build-js
 	$(BABEL) --watch $(BABEL_OPTIONS)
 
-build-css: $(NODE_SASS)
-	$(NODE_SASS) --output-style compressed src/scss/style.scss lib/style.css
+build-css: $(SASS)
+	$(SASS) --style=compressed --no-source-map src/scss/style.scss lib/style.css
 
-watch-css: $(NODE_SASS) build-css
-	$(NODE_SASS) --watch --output-style compressed src/scss/style.scss lib/style.css
+watch-css: $(SASS) build-css
+	$(SASS) --watch --style=compressed --no-source-map src/scss/style.scss lib/style.css
 
 run-server:
 	# npm start
@@ -59,5 +59,5 @@ tmux:
 $(BABEL):
 	npm install
 
-$(NODE_SASS):
+$(SASS):
 	npm install
