@@ -3,21 +3,20 @@
     "version": "0.1.0",
     "private": true,
     "dependencies": {
-        "@testing-library/jest-dom": "^4.2.4",
+        "@testing-library/jest-dom": "^5.17.0",
         "@testing-library/react": "^9.5.0",
         "@testing-library/user-event": "^7.2.1",
-        "node-sass": "^9.0.0",
         "react": "^16.13.0",
         "react-dom": "^16.13.0",
         "react-ga": "^2.7.0",
         "react-router-dom": "^5.1.2",
         "react-scripts": "5.0.1",
+        "sass": "^1.80.0",
         "styled-components": "^5.0.1"
     },
     "scripts": {
         "start": "react-scripts start",
         "build": "react-scripts build",
-        "postbuild": "react-snap",
         "test": "react-scripts test",
         "eject": "react-scripts eject"
     },
@@ -37,7 +36,15 @@
         ]
     },
     "devDependencies": {
-        "babel-plugin-styled-components": "^1.10.7",
-        "react-snap": "^1.23.0"
+        "babel-plugin-styled-components": "^1.10.7"
+    },
+    "overrides": {
+        "websocket-driver": "^0.8.3",
+        "serialize-javascript": "^7.1.5",
+        "svgo": "^2.8.4",
+        "resolve-url-loader": "^5.0.0",
+        "qs": "^6.17.1",
+        "webpack-dev-middleware": "^7.4.6",
+        "underscore": "^1.13.8"
     }
 }
